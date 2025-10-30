@@ -1,1 +1,1 @@
-# Parcial2
+# ejemplo_tipo_parcial2
